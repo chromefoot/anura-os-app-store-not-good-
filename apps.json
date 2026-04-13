@@ -7,7 +7,8 @@
       "description": "This is a placeholder app for Anura OS.",
       "version": "1.0",
       "icon": "https://raw.githubusercontent.com/chromefoot/anura-os-app-store-not-good-/main/icons/sample-app.png",
-      "url": "https://raw.githubusercontent.com/chromefoot/anura-os-app-store-not-good-/main/apps/sample-app.zip"
+      "url": "https://raw.githubusercontent.com/chromefoot/anura-os-app-store-not-good-/main/apps/sample-app.zip",
+      "sha256": "TODO:replace_with_sha256_hash_when_app_artifact_is_published"
     }
   ]
 }

@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts and binaries
+*.zip
+!apps/*.zip
